@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vant.Ai - Dashboard</title>
+    <link rel="shortcut icon" href="imagens/new.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="dashboard.html">
+            <img src="imagens/ventaiAtivo 3.png" alt="Vant.Ai" width="120">
+        </a>
+        <nav>
+            <ul>
+                <li><strong>Início</strong></li>
+                <li><a href="lista-leads.html">Gerador de Leads</a></li>
+                <li><a href="configurar-playbook.html">Meus Playbooks</a></li>
+                <li><a href="login.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bem-vindo, Vendedor!</h2>
+            <p>Aqui está o resumo da sua produtividade hoje:</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-value">15</span>
+                    <span class="stat-label">Leads Identificados</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value">8</span>
+                    <span class="stat-label">Playbooks Gerados</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value">12%</span>
+                    <span class="stat-label">Taxa de Conversão</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Ações Rápidas</h3>
+            <p>O que você deseja fazer agora?</p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <h4>Encontrar novos Leads</h4>
+                    <p>Busque empresas e pessoas no seu setor.</p>
+                    <a href="lista-leads.html" class="btn btn-primary btn-sm">Começar Busca</a>
+                </div>
+                <div class="card">
+                    <h4>Ver Playbooks Recentes</h4>
+                    <p>Acesse roteiros gerados anteriormente.</p>
+                    <a href="configurar-playbook.html" class="btn btn-outline btn-sm">Abrir Histórico</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Funil de Vendas</h3>
+            <p>Distribuição dos seus 15 leads ao longo do processo de prospecção:</p>
+
+            <div class="funnel">
+                <div class="funnel-stage">
+                    <span class="funnel-label">Novos leads</span>
+                    <div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:100%"></div></div>
+                    <span class="funnel-count">15</span>
+                </div>
+                <div class="funnel-stage">
+                    <span class="funnel-label">Em contato</span>
+                    <div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:60%"></div></div>
+                    <span class="funnel-count">9</span>
+                </div>
+                <div class="funnel-stage">
+                    <span class="funnel-label">Playbook gerado</span>
+                    <div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:53%"></div></div>
+                    <span class="funnel-count">8</span>
+                </div>
+                <div class="funnel-stage">
+                    <span class="funnel-label">Convertidos</span>
+                    <div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:12%"></div></div>
+                    <span class="funnel-count">2</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Atividade Recente</h3>
+            <div class="activity-list">
+                <div class="activity-item">
+                    <span class="activity-text">Playbook gerado para <strong>Construtora Nordeste</strong> usando SPIN Selling</span>
+                    <span class="activity-time">há 2h</span>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-text">Novo lead identificado: <strong>Marina Silva</strong>, Boutique Sol</span>
+                    <span class="activity-time">há 5h</span>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-text">Playbook gerado para <strong>AgroTech Soluções</strong> usando BANT</span>
+                    <span class="activity-time">ontem</span>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-text">Cadastro concluído e perfil de vendedor configurado</span>
+                    <span class="activity-time">ontem</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="card">
+                <h4>Dica do dia</h4>
+                <p>Antes de aplicar o SPIN Selling, confirme se o lead já reconhece o problema. Pular direto para a pergunta de necessidade costuma soar precipitado e enfraquece a abordagem.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vant.Ai - Sistema de Inteligência Comercial</p>
+        <p class="footer-credits">
+            Projeto acadêmico de Desenvolvimento Web &mdash; Faculdade Nova Roma<br>
+            Integrantes: Pedro Henrique Rodrigues de Brito (Matrícula: 202610174) &middot;
+            Samuel Aurelio da Silva (Matrícula: 202610242) &middot;
+            Lucas da Silva Chaves (Matrícula: 202610160)
+        </p>
+    </footer>
+
+</body>
+</html>
